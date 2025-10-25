@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nama Anda | Portofolio Programmer</title>
+    <meta name="description" content="Portofolio online dari [Nama Anda], seorang [Peran Anda] yang berfokus pada pengembangan web modern dan responsif.">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">Portofolio</a>
+            <div class="nav-links" id="navLinks">
+                <a href="#about">Tentang</a>
+                <a href="#skills">Keahlian</a>
+                <a href="#projects">Proyek</a>
+                <a href="#contact">Kontak</a>
+            </div>
+            <button class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <section id="hero" class="hero">
+        <div class="container">
+            <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+                <img src="fotoku.jpg" alt="Foto Profil Nama Anda" class="profile-pic">
+                <h1>Halo, saya <span class="highlight">Indra Nurman</span></h1>
+                <p class="role-text">Saya adalah seorang <span class="typing-effect"></span></p>
+                <div class="social-links">
+                    <a href="https://github.com/akun-github-anda" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com/in/akun-linkedin-anda" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="mailto:indranurman396@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+                <a href="#projects" class="btn-primary">Lihat Proyek Saya</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="container" data-aos="fade-up" data-aos-duration="1000">
+            <h2>Tentang Saya</h2>
+            <p>Saya adalah seorang [peran Anda, misalnya: Full-Stack Developer] dengan pengalaman di [sebutkan beberapa teknologi utama, misal: React.js, Node.js, dan database]. Saya menyukai tantangan dalam membangun aplikasi web yang efisien, responsif, dan mudah digunakan. Saya selalu berusaha untuk mempelajari teknologi baru dan menerapkan praktik terbaik dalam setiap proyek.</p>
+            <p>Selain coding, saya juga [hobi/minat lain yang relevan, misal: suka membaca dokumentasi teknis, atau berkontribusi di komunitas open source].</p>
+        </div>
+    </section>
+
+    <section id="skills" class="skills-section">
+        <div class="container" data-aos="fade-up" data-aos-duration="1000">
+            <h2>Keahlian Saya</h2>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <i class="fab fa-html5"></i>
+                    <span>HTML5</span>
+                </div>
+                <div class="skill-item">
+                    <i class="fab fa-css3-alt"></i>
+                    <span>CSS3</span>
+                </div>
+                <div class="skill-item">
+                    <i class="fab fa-js"></i>
+                    <span>JavaScript</span>
+                </div>
+                <div class="skill-item">
+                    <i class="fab fa-react"></i>
+                    <span>React.js</span>
+                </div>
+                <div class="skill-item">
+                    <i class="fab fa-node-js"></i>
+                    <span>Node.js</span>
+                </div>
+                <div class="skill-item">
+                    <i class="fas fa-database"></i>
+                    <span>SQL/NoSQL</span>
+                </div>
+                <div class="skill-item">
+                    <i class="fab fa-git-alt"></i>
+                    <span>Git & GitHub</span>
+                </div>
+                <div class="skill-item">
+                    <i class="fab fa-python"></i>
+                    <span>Python</span>
+                </div>
+                </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <h2>Proyek Terbaru Saya</h2>
+            <div class="projects-grid">
+                <div class="project-card" data-aos="fade-up" data-aos-duration="1000">
+                    <img src="https://via.placeholder.com/400x250?text=Project+1+Image" alt="Proyek 1" class="project-image">
+                    <h3>Nama Proyek 1</h3>
+                    <p class="project-description">Aplikasi web yang memungkinkan pengguna untuk [deskripsi singkat fungsi utama]. Dibangun menggunakan [teknologi utama: misal React, Node.js, MongoDB].</p>
+                    <div class="project-tech-stack">
+                        <span>#React</span> <span>#Nodejs</span> <span>#MongoDB</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/akun-github-anda/project1" target="_blank" class="btn-secondary">
+                            <i class="fab fa-github"></i> Kode
+                        </a>
+                        <a href="https://demoproject1.netlify.app" target="_blank" class="btn-secondary">
+                            <i class="fas fa-external-link-alt"></i> Demo
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card" data-aos="fade-up" data-aos-duration="1200">
+                    <img src="https://via.placeholder.com/400x250?text=Project+2+Image" alt="Proyek 2" class="project-image">
+                    <h3>Nama Proyek 2</h3>
+                    <p class="project-description">Platform e-commerce sederhana dengan fitur [deskripsi singkat]. Menggunakan [teknologi utama: misal Vue.js, Express, PostgreSQL].</p>
+                    <div class="project-tech-stack">
+                        <span>#Vuejs</span> <span>#Express</span> <span>#PostgreSQL</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/akun-github-anda/project2" target="_blank" class="btn-secondary">
+                            <i class="fab fa-github"></i> Kode
+                        </a>
+                        <a href="https://demoproject2.vercel.app" target="_blank" class="btn-secondary">
+                            <i class="fas fa-external-link-alt"></i> Demo
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card" data-aos="fade-up" data-aos-duration="1400">
+                    <img src="https://via.placeholder.com/400x250?text=Project+3+Image" alt="Proyek 3" class="project-image">
+                    <h3>Nama Proyek 3</h3>
+                    <p class="project-description">Situs portofolio pribadi responsif yang dibuat dari awal dengan [teknologi utama: misal HTML, CSS, JavaScript Vanilla].</p>
+                    <div class="project-tech-stack">
+                        <span>#HTML</span> <span>#CSS</span> <span>#JavaScript</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/akun-github-anda/project3" target="_blank" class="btn-secondary">
+                            <i class="fab fa-github"></i> Kode
+                        </a>
+                        <a href="https://demoproject3.netlify.app" target="_blank" class="btn-secondary">
+                            <i class="fas fa-external-link-alt"></i> Demo
+                        </a>
+                    </div>
+                </div>
+                </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container" data-aos="fade-up" data-aos-duration="1000">
+            <h2>Hubungi Saya</h2>
+            <p>Tertarik untuk berkolaborasi atau memiliki pertanyaan? Jangan ragu untuk menghubungi saya!</p>
+            <div class="contact-methods">
+                <a href="mailto:indranurman396@gmail.com" class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>indranurman396@gmail.com</span>
+                </a>
+                <a href="https://linkedin.com/in/akun-linkedin-anda" target="_blank" class="contact-item">
+                    <i class="fab fa-linkedin-in"></i>
+                    <span>LinkedIn</span>
+                </a>
+                <a href="https://github.com/akun-github-anda" target="_blank" class="contact-item">
+                    <i class="fab fa-github"></i>
+                    <span>GitHub</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Indra Nurman. Hak Cipta Dilindungi.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            once: true, // Animasi hanya berjalan sekali
+            duration: 800, // Durasi animasi
+            easing: 'ease-out' // Fungsi easing
+        });
+    </script>
+
+    <script src="script.js"></script>
+</body>
+</html>
